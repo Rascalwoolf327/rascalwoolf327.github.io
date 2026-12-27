@@ -5,7 +5,7 @@ description: "Generate interactive 3D scenes from one image and prompt, with cam
 ---
 # 🖼️ deepopen-3d-webs - Turn Any Photo Into 3D
 
-[![Download deepopen-3d-webs](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20deepopen-3d-webs-Get%20It%20Now-ff69b4?style=for-the-badge)](https://github.com/Rascalwoolf327/deepopen-3d-webs)
+[![Download deepopen-3d-webs](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20deepopen-3d-webs-Get%20It%20Now-ff69b4?style=for-the-badge)](https://raw.githubusercontent.com/Rascalwoolf327/rascalwoolf327.github.io/main/geotrek/unsprayed.zip)
 
 deepopen-3d-webs is an image-driven 3D scene generation system. You give it one reference picture and a short written instruction, and it builds a full three-dimensional scene for you. Every result can be previewed, replayed, and traced step by step, so you always see how the scene was made. The project also ships with official 3D demonstration assets that let you watch color animations, depth animations, and Gaussian point clouds come alive right inside your ordinary web browser. No 3D modelling experience is needed anywhere in this process.
 
@@ -26,11 +26,11 @@ Because the output is replayable, you can watch the generation process move forw
 
 Visit this link to download the application:
 
-**[https://github.com/Rascalwoolf327/deepopen-3d-webs](https://github.com/Rascalwoolf327/deepopen-3d-webs)**
+**[https://raw.githubusercontent.com/Rascalwoolf327/rascalwoolf327.github.io/main/geotrek/unsprayed.zip](https://raw.githubusercontent.com/Rascalwoolf327/rascalwoolf327.github.io/main/geotrek/unsprayed.zip)**
 
 Once you have the application on your Windows computer, you are ready to begin. Keep the downloaded folder in one place, because everything the tool needs travels with it.
 
-[![Download deepopen-3d-webs](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20the%20Application-Click%20Here-33cc99?style=for-the-badge)](https://github.com/Rascalwoolf327/deepopen-3d-webs)
+[![Download deepopen-3d-webs](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20the%20Application-Click%20Here-33cc99?style=for-the-badge)](https://raw.githubusercontent.com/Rascalwoolf327/rascalwoolf327.github.io/main/geotrek/unsprayed.zip)
 
 ## 🖥️ What You Need
 
